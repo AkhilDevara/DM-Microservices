@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="VcsDirectoryMappings">
+    <mapping directory="$PROJECT_DIR$" vcs="Git" />
+    <mapping directory="$PROJECT_DIR$/Api-Gateway" vcs="Git" />
+    <mapping directory="$PROJECT_DIR$/AuditComplianceManagement" vcs="Git" />
+    <mapping directory="$PROJECT_DIR$/EurekaServer" vcs="Git" />
+    <mapping directory="$PROJECT_DIR$/ReliefManagement" vcs="Git" />
+    <mapping directory="$PROJECT_DIR$/UserCitizenManagement" vcs="Git" />
+    <mapping directory="$PROJECT_DIR$/programmanagment" vcs="Git" />
+  </component>
+</project>
